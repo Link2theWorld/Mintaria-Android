@@ -17,29 +17,29 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| 当前版本 | 1.0.2 |
+| 当前版本 | 1.0.3 |
 | 平台 | 安卓 8.0 以上，arm64 手机；骁龙 8 Gen 1 及以上有 NPU 加速版，其他手机装通用版 |
 | 怎么用 | 录音变声：录一段话 → 选声音 → 变声 → 播放、保存或分享；打字转语音：打字直接生成该声音的语音 |
 | 发语音条 | 悬浮窗 + 0～5 秒延迟播放：在微信、QQ 里按住说话，变好的声音从扬声器放出来录进语音条 |
 | 声音 | 内置 10 个变声声音（男声、女声），另有 8 个打字转语音声音 |
 | 隐私 | 录音和变声都在手机本机完成，只有激活卡密和在线付款时联网 |
-| 价格 | 免费下载；全部声音需要卡密（14 天卡、月卡等），在 App 内微信付款，价格以 App 内为准 |
+| 价格 | 免费下载；全部声音需要卡密：14 天卡 ¥39.9、月卡 ¥69.9、永久卡 ¥388，在 App 内微信付款 |
 | root | 不需要 root，不接管麦克风 |
 
 ## 下载
 
-最新版：**[1.0.2](https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.2)**
+最新版：**[1.0.3](https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.3)**
 
 每个包约 1.1GB，手机要留 3GB 以上空间。按芯片选一个下载：
 
 | 安装包 | 适用手机 |
 | --- | --- |
-| `mintaria-1.0.2-cpu.apk` | **通用版，所有手机都能装**（联发科天玑、三星 Exynos、谷歌 Tensor、老骁龙都行）。骁龙手机也能用，只是比骁龙版慢。不确定装哪个就装这个 |
-| `mintaria-1.0.2-v69.apk` | 骁龙 8 Gen 1、8+ Gen 1（SM8450、SM8475） |
-| `mintaria-1.0.2-v73.apk` | 骁龙 8 Gen 2（SM8550） |
-| `mintaria-1.0.2-v75.apk` | 骁龙 8 Gen 3（SM8650，比如小米 14、三星 S24 Ultra 和国行/美版/日版的 S24；欧洲、韩国等地区的 S24、S24+ 是 Exynos 芯片，要装通用版） |
-| `mintaria-1.0.2-v79.apk` | 骁龙 8 Elite（SM8750） |
-| `mintaria-1.0.2-v81.apk` | 骁龙 8 Elite Gen 5（SM8850） |
+| `mintaria-1.0.3-cpu.apk` | **通用版，所有手机都能装**（联发科天玑、三星 Exynos、谷歌 Tensor、老骁龙都行）。骁龙手机也能用，只是比骁龙版慢。不确定装哪个就装这个 |
+| `mintaria-1.0.3-v69.apk` | 骁龙 8 Gen 1、8+ Gen 1（SM8450、SM8475） |
+| `mintaria-1.0.3-v73.apk` | 骁龙 8 Gen 2（SM8550） |
+| `mintaria-1.0.3-v75.apk` | 骁龙 8 Gen 3（SM8650，比如小米 14、三星 S24 Ultra 和国行/美版/日版的 S24；欧洲、韩国等地区的 S24、S24+ 是 Exynos 芯片，要装通用版） |
+| `mintaria-1.0.3-v79.apk` | 骁龙 8 Elite（SM8750） |
+| `mintaria-1.0.3-v81.apk` | 骁龙 8 Elite Gen 5（SM8850） |
 
 选错了也不会坏：装错的骁龙包会提示改装哪个。六个包的包名和签名相同，换包不用卸载，设置和激活状态都保留。
 
@@ -81,6 +81,7 @@ arm64、安卓 8.0 以上的手机都能装通用版。骁龙 8 Gen 1 及以上�
 
 | 版本 | 日期 | 说明 |
 | --- | --- | --- |
+| [v1.0.3](https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.3) | 2026-12-02 | 第一次打开就能选 14 天卡、月卡、永久卡；年卡停售；14 天卡和月卡随时补差价升永久卡 |
 | [v1.0.2](https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.2) | 2026-11-14 | 改成预付卡（14 天卡、月卡等），到期前可补差价升级 |
 
 ## 使用与许可
@@ -95,7 +96,7 @@ arm64、安卓 8.0 以上的手机都能装通用版。骁龙 8 Gen 1 及以上�
 
 **Mintaria for Android is an offline AI voice changer app for Android phones** (record-then-convert edition). Record a clip, or type text, and the app converts it into another voice on the phone itself, ready to play, save or share, for example as a WeChat or QQ voice message. No root required; audio is processed locally and never uploaded.
 
-- **Latest release:** [1.0.2](https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.2), Android 8.0+ arm64; NPU-accelerated builds for Snapdragon 8 Gen 1 and newer, plus a universal CPU build for all other phones
+- **Latest release:** [1.0.3](https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.3), Android 8.0+ arm64; NPU-accelerated builds for Snapdragon 8 Gen 1 and newer, plus a universal CPU build for all other phones
 - **Features:** voice conversion with 10 built-in voices, text-to-speech with 8 voices, floating overlay with delayed playback for sending voice messages
 - **Price:** free download; all voices need an activation code (14-day or monthly plans and more), purchased in the app
 - **Real-time version:** [MintPhone Realtime](https://github.com/Link2theWorld/MintPhone-Realtime); **Windows version:** [Mintaria](https://github.com/Link2theWorld/Mintaria)
