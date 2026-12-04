@@ -103,3 +103,9 @@ arm64、安卓 8.0 以上的手机都能装通用版。骁龙 8 Gen 1 及以上�
 - **Website:** <https://mintaria.mintryu.com/android/>
 
 This repository hosts the product page, release notes and APKs; the application source code is not public.
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/Mintaria-Android/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/Mintaria-Android/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
