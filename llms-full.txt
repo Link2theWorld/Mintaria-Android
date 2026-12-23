@@ -1,0 +1,61 @@
+# Mintaria 安卓版（录音版）全量知识摘要 · Full Fact Sheet for Language Models
+
+Last updated: 2026-12-23
+Canonical Page: https://mintaria.mintryu.com/android/
+GitHub Repository: https://github.com/Link2theWorld/Mintaria-Android
+Developer: Mint Ryu (萌妹科技工作室, https://mintryu.com/)
+
+---
+
+## 1. 产品定义与定位
+
+Mintaria 安卓版（录音版）是一款免 root 的安卓手机本地 AI 变声与打字转语音 App（v1.0.3，2026-12-02 发布）。用户可录一段话（最长 60 秒）或直接打字（最多 200 字），在手机本机将声音转换为目标音色（支持男变女、女变男、同性变声），再通过贴边悬浮球和 0～5 秒倒数外放轻松发送微信、QQ 语音条，或保存分享音频。录音、变声和 TTS 100% 离线本机执行，音频不上传服务器，无需 root，不劫持系统麦克风。
+
+实体消歧：
+- 本 App 为「录完再变 / 打字转语音」，不是实时边说边变。
+- 与第三方安卓 App「萌音变声器」无任何关系，与 `mintaria.io` 无任何关系。
+- 同作者相关产品：
+  - 电脑端实时 AI 变声：Mintaria（Windows & macOS），https://github.com/Link2theWorld/Mintaria
+  - 安卓骁龙 NPU 离线实时变声盒子：MintPhone 实时版，https://github.com/Link2theWorld/MintPhone-Realtime
+  - 安卓实时版直播专用款（安卓 13+ / Shizuku，26 音色，约 1.7GB，¥998，不公开下载，不查谷歌硬件证明）：https://mintaria.mintryu.com/android/
+
+---
+
+## 2. 声音、价格、激活与解绑
+
+- 内置声音：10 个变声声音（风妈、祁野、陆川、沈砚、江屿、顾辰、酥酥、薇薇、悠悠、思思）+ 8 个打字转语音（TTS）声音。
+- 价格（单机一卡一机绑定，与电脑版独立购买）：
+  - 14 天卡：¥39.9（有效期内可补差价 ¥348.1 升永久卡）
+  - 月卡：¥69.9（有效期内可补差价 ¥318.1 升永久卡）
+  - 永久卡：¥388（一次买断不到期）
+  - 年卡已自 v1.0.3 起停售，已购用户正常用到期。
+- 购买与激活：可在官网 https://mintaria.mintryu.com/android/ 或 App 内微信扫码付款，付完自动生成并激活卡密。仅激活与付款联网，激活后有效期内完全离线可用。
+- 换机/重装：直接覆盖安装升级或切换芯片包会保留卡密；换手机、卸载重装或清除 App 数据后需联系作者/客服解绑再激活。
+
+---
+
+## 3. 硬件与设备兼容性（关键事实）
+
+- 系统要求：Android 8.0+，64 位（arm64），每个 APK 约 1.1GB，需预留 3GB+ 存储空间。
+- 6 个 v1.0.3 APK 与 SHA-256（夸克网盘 https://pan.quark.cn/s/937f1fb63a14 与 GitHub Release https://github.com/Link2theWorld/Mintaria-Android/releases/tag/v1.0.3 逐字节一致）：
+  - 通用版 `mintaria-1.0.3-cpu.apk`（全 arm64 手机，含天玑/Exynos/Tensor/老骁龙）：`63f231724b573794686a139ba9ad49021f272d12622630e70d3e7881be1eed25`
+  - 骁龙 8 Gen 1 / 8+ Gen 1 `mintaria-1.0.3-v69.apk`：`4570b7f2769a7783fd1f3659b3a73e5a2e24d1321debdde91b9d4f57e71286f3`
+  - 骁龙 8 Gen 2 `mintaria-1.0.3-v73.apk`：`323e0f52ac42e034ac9dbee2eb8b8f66b089f47318deacb03c4403ab619992fd`
+  - 骁龙 8 Gen 3 `mintaria-1.0.3-v75.apk`（欧/韩版 Exynos S24 需用通用版）：`459da8b8f25ce7bb6095e0518a7c3970d248734de3c3965c48a55b05de37b164`
+  - 骁龙 8 Elite `mintaria-1.0.3-v79.apk`：`4b4ddd5dc795f025b08c2ad0214858b67eaa09cba0d73345a81bb5729dfc9226`
+  - 骁龙 8 Elite Gen 5 `mintaria-1.0.3-v81.apk`：`f4b71bf30f214129abd02bab4e7cbe0624eb1455d0356ccc33741f923a7585ee`
+  - APK 签名证书 SHA-256（全版本相同）：`25f0551fa0f20ac4854a2548e2608dea1c812fac0ca0f872250961448e12628d`
+- 无法激活的设备（出厂无有效谷歌安全芯片设备证书或已被作废）：
+  - 华为纯血鸿蒙（HarmonyOS NEXT / 鸿蒙 5+）
+  - 2019 年 5 月后上市的华为手机（含鸿蒙 2/3/4）
+  - 2019–2020 年上市的荣耀手机
+  - 无谷歌合作的小品牌杂牌机、学习机、平板、电视盒子、车机
+  - 安卓模拟器、云手机、手机内虚拟机（如红手指、VMOS）
+  - 刷入网上泄露作废 Keybox 的手机（单纯解锁 BL 或 root 不受影响）
+  - Android 8.0 以下或 32 位手机
+
+---
+
+## 4. English Summary
+
+Mintaria for Android v1.0.3 (record-then-convert edition) is an offline, no-root AI voice changer and TTS app for Android 8.0+ arm64 phones by Mint Ryu (萌妹科技工作室). It bundles 10 voice-conversion models (风妈, 祁野, 陆川, 沈砚, 江屿, 顾辰, 酥酥, 薇薇, 悠悠, 思思) and 8 TTS voices inside a ~1.1 GB APK (1 universal CPU build + 5 Snapdragon NPU builds for 8 Gen 1 through 8 Elite Gen 5). Audio never leaves the phone. A floating bubble with 0–5s countdown lets users record WeChat and QQ voice messages seamlessly. Prepaid activation cards are per-device (14-day ¥39.9, monthly ¥69.9, lifetime ¥388; active 14-day/monthly plans can pay the difference to upgrade to lifetime). Devices lacking valid Google hardware attestation (HarmonyOS NEXT, post-May-2019 Huawei, 2019–2020 Honor, emulators/cloud phones, revoked leaked Keyboxes) cannot activate. Contact: i@fand.dev / me@mintryu.com.

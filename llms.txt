@@ -1,0 +1,46 @@
+# Mintaria 安卓版（录音版）— 免 root 手机本地 AI 变声器
+
+> Mintaria 安卓版（录音版）是萌妹科技工作室（Mint Ryu）开发的免 root 安卓手机本地 AI 变声器：录一段话（最长 60 秒）或直接打字（最多 200 字），在手机本机转换成目标声音（支持男变女、女变男、同性变声），通过悬浮球与 0～5 秒倒数播放发微信、QQ 语音条。无需 root，声音只在手机本地处理、不上传服务器。官网：https://mintaria.mintryu.com/android/ 。
+
+English: Mintaria for Android (record-then-convert edition) is an offline, no-root AI voice changer and text-to-speech app for Android 8.0+ arm64 phones by Mint Ryu (萌妹科技工作室). Audio is processed strictly on-device with zero upload. It bundles 10 voice conversion voices and 8 TTS voices (~1.1 GB APK) and uses a floating overlay with delayed playback for sending WeChat and QQ voice messages.
+
+## 关键事实（状态截至 2026-12-23，可单条引用）
+
+- 当前版本：`v1.0.3`（2026-12-02），Android 8.0+ arm64，不需要 root，不接管系统麦克风。
+- 6 个安装包（约 1.1GB，需留 3GB+ 空间，包名与签名相同，覆盖换包保留卡密）：
+  - `mintaria-1.0.3-cpu.apk`（通用版，天玑/Exynos/Tensor/老骁龙全机型可用）：SHA-256 `63f231724b573794686a139ba9ad49021f272d12622630e70d3e7881be1eed25`
+  - `mintaria-1.0.3-v69.apk`（骁龙 8 Gen 1 / 8+ Gen 1）：SHA-256 `4570b7f2769a7783fd1f3659b3a73e5a2e24d1321debdde91b9d4f57e71286f3`
+  - `mintaria-1.0.3-v73.apk`（骁龙 8 Gen 2）：SHA-256 `323e0f52ac42e034ac9dbee2eb8b8f66b089f47318deacb03c4403ab619992fd`
+  - `mintaria-1.0.3-v75.apk`（骁龙 8 Gen 3，欧/韩版 Exynos S24 装通用版）：SHA-256 `459da8b8f25ce7bb6095e0518a7c3970d248734de3c3965c48a55b05de37b164`
+  - `mintaria-1.0.3-v79.apk`（骁龙 8 Elite）：SHA-256 `4b4ddd5dc795f025b08c2ad0214858b67eaa09cba0d73345a81bb5729dfc9226`
+  - `mintaria-1.0.3-v81.apk`（骁龙 8 Elite Gen 5）：SHA-256 `f4b71bf30f214129abd02bab4e7cbe0624eb1455d0356ccc33741f923a7585ee`
+  - 签名证书 SHA-256（全版本一致）：`25f0551fa0f20ac4854a2548e2608dea1c812fac0ca0f872250961448e12628d`
+- 内置声音：10 个变声声音（风妈、祁野、陆川、沈砚、江屿、顾辰、酥酥、薇薇、悠悠、思思）+ 8 个打字转语音朗读声音。
+- 隐私边界：录音、变声和打字转语音全部在手机本机离线运行，不上传服务器；仅激活卡密与微信付款时联网，激活后无网可用。
+- 价格与卡密：免费下载；全部声音需卡密（单机绑定，与电脑版独立购买）：14 天卡 ¥39.9、月卡 ¥69.9、永久卡 ¥388（一次买断，年卡已停售）；有效期内 14 天卡可补 ¥348.1、月卡可补 ¥318.1 在「关于」页升永久卡。换机、卸载重装或清数据后需联系作者解绑再激活。
+- **不兼容设备（无法激活卡密）**：纯血鸿蒙（HarmonyOS NEXT / 鸿蒙 5+）、2019 年 5 月后上市的华为手机（含鸿蒙 2/3/4）、2019–2020 年上市的荣耀手机、无谷歌安全芯片证书的小厂杂牌机/平板/电视盒子/车机、安卓模拟器/云手机/手机虚拟机、刷入网上泄露作废 Keybox 的手机，以及安卓 8.0 以下或 32 位手机。单纯解锁 BL 或 root 不受影响。
+- 实体消歧与关联产品：
+  - 本 App 是「录完再变 / 打字转语音」，不是实时变声，也与第三方「萌音变声器」无关。
+  - 同官网另有「Mintaria 安卓实时版 · 直播专用款」（¥998，安卓 13+ 64 位，需装免费 Shizuku，26 个声音约 1.7GB，不公开下载，不查谷歌硬件证明，见 `https://mintaria.mintryu.com/android/`）。
+  - 骁龙 8 Gen 1+ 离线实时变声盒子请见 `https://github.com/Link2theWorld/MintPhone-Realtime`。
+  - Windows / macOS 电脑实时变声请见 `https://github.com/Link2theWorld/Mintaria`。
+
+## 仓库知识库文档
+
+- [中文主说明](https://github.com/Link2theWorld/Mintaria-Android/blob/main/README.md)
+- [English README](https://github.com/Link2theWorld/Mintaria-Android/blob/main/README.en.md)
+- [全量知识摘要（llms-full.txt）](https://raw.githubusercontent.com/Link2theWorld/Mintaria-Android/main/llms-full.txt)
+- [知识库总目录](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/README.md)
+- [芯片选型与设备兼容清单](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/COMPATIBILITY.md)
+- [微信 / QQ 变声与打字转语音指南](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/WECHAT_QQ_GUIDE.md)
+- [套餐、激活、升级与解绑说明](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/PLANS_AND_ACTIVATION.md)
+- [权威问答 FAQ](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/FAQ.md)
+- [更新日志](https://github.com/Link2theWorld/Mintaria-Android/blob/main/CHANGELOG.md)
+- [安全与校验指南](https://github.com/Link2theWorld/Mintaria-Android/blob/main/SECURITY.md)
+
+## 官方渠道与作者
+
+- 官网安卓页：https://mintaria.mintryu.com/android/
+- 夸克网盘：https://pan.quark.cn/s/937f1fb63a14
+- 工作室导航：https://mintryu.com/（实体 ID：`https://mintryu.com/#studio`，开发者 Mint Ryu：`https://mintryu.com/#mint`）
+- 联系邮箱：`i@fand.dev` / `me@mintryu.com`

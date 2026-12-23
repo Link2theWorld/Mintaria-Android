@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 机型兼容性与使用知识库 · Knowledge Base
+    url: https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/README.md
+    about: 下单前先核对华为/荣耀/鸿蒙兼容性与 APK 选型。
+  - name: 官网安卓页与购卡解绑 · Website & Support
+    url: https://mintaria.mintryu.com/android/
+    about: 购卡、换机解绑与直播实时版咨询请走官网或联系客服。
+  - name: 安全漏洞私密报告 · Security Vulnerability
+    url: https://github.com/Link2theWorld/Mintaria-Android/security/advisories/new
+    about: 请勿公开发 Issue 披露安全漏洞。

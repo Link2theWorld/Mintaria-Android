@@ -1,0 +1,30 @@
+name: 问题反馈 · Bug report
+description: 安装失败、变声异常、悬浮窗或音频播放问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先查看 [机型兼容清单](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/COMPATIBILITY.md) 与 [FAQ](https://github.com/Link2theWorld/Mintaria-Android/blob/main/docs/FAQ.md)。
+        **请勿在公开 Issue 中贴出卡密、设备码或微信付款订单号。** 购买、换机解绑请见 [官网安卓页](https://mintaria.mintryu.com/android/) 或发邮件至 `me@mintryu.com`。
+  - type: input
+    id: version
+    attributes:
+      label: App 版本与安装包类型
+      placeholder: 例如 1.0.3-cpu 或 1.0.3-v75
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号、芯片与安卓版本
+      placeholder: 例如 小米 14 / 骁龙 8 Gen 3 / Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 简述操作步骤、出现的问题及报错文案。
+    validations:
+      required: true

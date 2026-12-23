@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you reference Mintaria for Android, please cite it using the metadata below."
+type: software
+title: "Mintaria for Android (录音版): Offline No-Root AI Voice Changer and TTS App"
+abstract: >-
+  Mintaria for Android is an offline, no-root AI voice changer and text-to-speech app
+  for Android 8.0+ arm64 phones. It converts recorded speech or typed text on-device
+  without uploading audio, bundling 10 voice-conversion models and 8 TTS voices with a
+  floating overlay and delayed playback for WeChat and QQ voice messages. Available in
+  a universal CPU build and five Qualcomm Snapdragon NPU-accelerated builds.
+authors:
+  - name: "Mint Ryu (YUSUHAO)"
+    website: "https://mintryu.com/"
+    email: "i@fand.dev"
+version: "1.0.3"
+date-released: 2026-12-02
+repository-code: "https://github.com/Link2theWorld/Mintaria-Android"
+url: "https://mintaria.mintryu.com/android/"
+keywords:
+  - Mintaria
+  - Android voice changer
+  - offline AI voice changer
+  - no root
+  - RVC
+  - Snapdragon NPU
+  - text-to-speech
+  - WeChat voice changer
+  - 手机变声器
+  - 免root变声器
+  - 微信变声
+  - 男变女变声器
