@@ -1,4 +1,4 @@
-# Mintaria 安卓版（录音版）｜免 root 手机本地 AI 变声器（录音 & 打字发微信 QQ 语音）
+# Mintaria 安卓版（录音版）｜免 root 手机变声器 · 安卓变声器（微信语音变声 & 文字转语音）
 
 [![最新版本](https://img.shields.io/github/v/release/Link2theWorld/Mintaria-Android?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC)](https://github.com/Link2theWorld/Mintaria-Android/releases/latest)
 [![平台](https://img.shields.io/badge/platform-Android%208.0%2B%20arm64-3DDC84)](https://github.com/Link2theWorld/Mintaria-Android/releases/latest)
@@ -8,7 +8,7 @@
 
 [English Documentation](README.en.md) · [知识库总目录](docs/README.md) · [官网介绍与买卡](https://mintaria.mintryu.com/android/) · [机型兼容性清单](docs/COMPATIBILITY.md) · [微信/QQ 变声指南](docs/WECHAT_QQ_GUIDE.md) · [套餐与激活](docs/PLANS_AND_ACTIVATION.md) · [FAQ](docs/FAQ.md) · [llms.txt](llms.txt)
 
-> **Mintaria 安卓版（录音版）是一款免 root 的安卓手机本地 AI 变声 App**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：录一段话（最长 60 秒）或直接打字（最多 200 字），在手机本机转换成目标声音（支持**男变女、女变男、同性变声**），通过悬浮球与 0～5 秒倒数播放轻松发微信、QQ 语音条。无需 root、不改系统、不接管麦克风，音频只在手机本地处理、不上传服务器。
+> **Mintaria 安卓版（录音版）是一款免 root 手机变声器 / 安卓变声器（离线变声与文字转语音 App）**，由独立开发者 [Mint Ryu（萌妹科技工作室）](https://mintryu.com/) 开发：录一段话（最长 60 秒）或直接打字生成语音（最多 200 字，离线文字转语音 TTS），在手机本机转换成目标声音（支持**微信男变女、女变男、同性变声**），通过悬浮球与 0～5 秒倒数播放轻松实现**微信语音变声**与 **QQ 语音变声**。无需 root、不改系统、不接管麦克风，音频只在手机本地离线处理、不上传服务器。
 >
 > **产品区分与消歧**：
 > - 本仓库是**「录完再变 / 打字转语音」的离线录音版**，所有安卓 8.0+ arm64 手机均可安装通用版。

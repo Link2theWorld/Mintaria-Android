@@ -8,7 +8,7 @@
 
 [简体中文 README](README.md) · [Knowledge Base](docs/README.md) · [Official Page](https://mintaria.mintryu.com/android/) · [Compatibility Guide](docs/COMPATIBILITY.md) · [Releases](https://github.com/Link2theWorld/Mintaria-Android/releases) · [llms.txt](llms.txt)
 
-> **Mintaria for Android (record-then-convert edition) is an offline, no-root AI voice changer and text-to-speech app for Android phones** by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). Record up to 60 seconds of speech or type up to 200 characters, convert locally on the phone (male-to-female, female-to-male, or same-gender), and play back through a floating bubble with a 0–5 second countdown to send WeChat and QQ voice messages. No root required; audio never leaves your phone.
+> **Mintaria for Android (record-then-convert edition) is a no-root Android voice changer, offline voice changer, and offline text to speech (TTS) app** by indie developer [Mint Ryu (萌妹科技工作室)](https://mintryu.com/). Record up to 60 seconds of speech or type up to 200 characters, convert locally on-device (male-to-female, female-to-male, or same-gender), and play back through a floating bubble with a 0–5 second countdown as a **WeChat voice changer** and QQ voice message tool. No root required; audio never leaves your phone.
 >
 > **Product Disambiguation:**
 > - Need **real-time** voice conversion on a Snapdragon 8 Gen 1+ phone? See [MintPhone Realtime](https://github.com/Link2theWorld/MintPhone-Realtime) (offline hardware-box style) or the Android 13+ Live Streaming Edition at [mintaria.mintryu.com/android/](https://mintaria.mintryu.com/android/).

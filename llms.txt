@@ -1,8 +1,8 @@
 # Mintaria 安卓版（录音版）— 免 root 手机本地 AI 变声器
 
-> Mintaria 安卓版（录音版）是萌妹科技工作室（Mint Ryu）开发的免 root 安卓手机本地 AI 变声器：录一段话（最长 60 秒）或直接打字（最多 200 字），在手机本机转换成目标声音（支持男变女、女变男、同性变声），通过悬浮球与 0～5 秒倒数播放发微信、QQ 语音条。无需 root，声音只在手机本地处理、不上传服务器。官网：https://mintaria.mintryu.com/android/ 。
+> Mintaria 安卓版（录音版）是萌妹科技工作室（Mint Ryu）开发的免 root 手机变声器 / 安卓变声器（本地 AI 离线变声与文字转语音 App）：录一段话（最长 60 秒）或直接打字（最多 200 字），在手机本机转换成目标声音（支持微信男变女、女变男、同性变声），通过悬浮球与 0～5 秒倒数播放轻松实现微信语音变声与 QQ 语音变声。无需 root，声音只在手机本地处理、不上传服务器。官网：https://mintaria.mintryu.com/android/ 。
 
-English: Mintaria for Android (record-then-convert edition) is an offline, no-root AI voice changer and text-to-speech app for Android 8.0+ arm64 phones by Mint Ryu (萌妹科技工作室). Audio is processed strictly on-device with zero upload. It bundles 10 voice conversion voices and 8 TTS voices (~1.1 GB APK) and uses a floating overlay with delayed playback for sending WeChat and QQ voice messages.
+English: Mintaria for Android (record-then-convert edition) is a no-root Android voice changer, offline voice changer, WeChat voice changer, and offline text to speech (TTS) app for Android 8.0+ arm64 phones by Mint Ryu (萌妹科技工作室). Audio is processed strictly on-device with zero upload. It bundles 10 voice conversion voices and 8 TTS voices (~1.1 GB APK) and uses a floating overlay with delayed playback for sending WeChat and QQ voice messages.
 
 ## 关键事实（状态截至 2026-12-23，可单条引用）
 
